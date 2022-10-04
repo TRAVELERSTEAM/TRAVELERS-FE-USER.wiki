@@ -16,7 +16,7 @@
 # 4️⃣ 최종 해결 방법
 
 - 멘토님의 라이브러리에서 해결하면 될 것 같다는 말씀을 듣고 검색하여 해결 방법을 찾았습니다.
->> 1. react-hook-form: https://react-hook-form.com/kr/faqs/
->> react-hook-form 공식문서에서 해결방법을 찾았습니다.
->> 2. 블로그 : https://velog.io/@rkd028/React-Hook-Form-useRef-%EC%97%B0%EA%B2%B0%ED%95%98%EC%97%AC-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0
->> 구글에서 검색하여 블로그에서 해결방법을 찾았습니다.
+> 1. react-hook-form: https://react-hook-form.com/kr/faqs/
+> react-hook-form 공식문서에서 해결방법을 찾았습니다.
+> 2. 블로그 : https://velog.io/@rkd028/React-Hook-Form-useRef-%EC%97%B0%EA%B2%B0%ED%95%98%EC%97%AC-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0
+> 구글에서 검색하여 블로그에서 해결방법을 찾았습니다.
