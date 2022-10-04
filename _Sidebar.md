@@ -11,4 +11,4 @@
 
 
 ## 🌎 배포
-https://verdant-swan-d082b5.netlify.app/
+https://glittery-scone-045ffe.netlify.app/
